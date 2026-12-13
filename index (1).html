@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Рихсибек & Гулмира — үйлену тойына шақыру</title>
+<meta name="description" content="10 қаңтар 2027 жыл, сағат 17:00. «Бунйод» мейрамханасы.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Рихсибек & Гулмира — тойға шақыру">
+<meta property="og:description" content="10 қаңтар 2027, сағат 17:00, «Бунйод» мейрамханасы">
+<meta property="og:url" content="https://sabiis05.github.io/Toi_Rixsibek_Gulmira/">
+<meta property="og:image" content="https://sabiis05.github.io/Toi_Rixsibek_Gulmira/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#35546e;--blue:#a9cfea;--sky:#d5e9f7;--milk:#fbfdff;--silver:#9fb2c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font:400 16px/1.8 "Noto Sans",system-ui,sans-serif;color:var(--ink);text-align:center;
+background:repeating-linear-gradient(115deg,#fff0 0 60px,#ffffff90 120px,#bcd9ee22 170px,#fff0 240px),linear-gradient(180deg,#e4f1fb,#fbfdff 30%,#dfeefa 65%,#f7fbfe)}
+body.locked{overflow:hidden;height:100%}
+section{position:relative;max-width:560px;margin:0 auto;padding:56px 24px}
+h1{font-weight:400}
+h1{font-size:clamp(46px,13.5vw,72px);color:#2f5575}
+h1 span{display:block}h1 i{display:block;font-style:normal;font-size:.65em;color:var(--silver)}
+h2{font-size:21px;font-weight:600;letter-spacing:.14em;margin-bottom:18px}
+.big{font-size:clamp(28px,8vw,38px);line-height:1.3}
+.frame{border:1px solid var(--silver);outline:1px solid #c5d5e3;outline-offset:6px;border-radius:180px 180px 14px 14px;background:#ffffffa6;padding:52px 22px 34px}
+.rings{display:block;width:100%;max-width:390px;margin:0 auto;animation:float 7s ease-in-out infinite}
+.spark{animation:tw 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.line{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto;color:var(--silver)}
+.line:before,.line:after{content:"";height:1px;width:70px;background:linear-gradient(90deg,#fff0,var(--silver),#fff0)}
+.flower{position:absolute;width:64px;opacity:.85;pointer-events:none;animation:float 8s ease-in-out infinite}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:26px}
+.timer div{background:linear-gradient(160deg,#fff,#dcecf8);border:1px solid #c3d5e5;border-radius:40px;padding:16px 2px;box-shadow:0 8px 20px #6f9cc022}
+.timer b{display:block;font-size:30px;font-weight:600;font-variant-numeric:tabular-nums}.timer small{font-size:15px}
+button{font:600 16px "Noto Sans",system-ui,sans-serif;color:var(--ink);cursor:pointer;border:1px solid #8fb4d1;border-radius:40px;padding:12px 30px;background:linear-gradient(135deg,#fff,#bcdcf3 55%,#e8f4fd);box-shadow:0 8px 22px #5d8db533}
+button:focus-visible{outline:2px solid #3f79a8;outline-offset:2px}
+#cover{position:fixed;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;padding:20px;background:radial-gradient(circle at 50% 35%,#fff,#cfe5f5);transition:opacity .9s,visibility .9s}
+#cover.gone{opacity:0;visibility:hidden}
+.env{position:relative;width:min(340px,88vw);aspect-ratio:3/2;perspective:900px;animation:rise 1.4s ease both}
+.env>*{position:absolute}
+.back{inset:0;background:#9fc6e3;border-radius:8px;box-shadow:0 26px 50px #4d7ea640}
+.card{left:7%;right:7%;top:8%;bottom:8%;background:var(--milk);padding-top:12%;transition:transform 1s .6s;font-size:36px}
+.front{inset:0;z-index:2;border-radius:8px;background:linear-gradient(150deg,#d8ecfa,#aed1ec);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
+.flap{left:0;right:0;top:0;height:62%;z-index:3;transform-origin:top;background:linear-gradient(#bcdbf1,#a2c9e7);clip-path:polygon(0 0,100% 0,50% 100%);transition:transform .8s,z-index 0s .4s}
+.seal{left:50%;top:60%;z-index:4;width:92px;height:92px;margin:-46px;border-radius:50%;display:grid;place-content:center;font-weight:600;font-size:23px;background:radial-gradient(circle at 35% 30%,#fff,#c3d0dc 55%,#8fa3b6);box-shadow:0 5px 12px #35546e55,inset 0 0 0 5px #ffffff70;transition:opacity .4s}
+.seal svg{width:44px;margin:auto}
+.open .flap{transform:rotateX(180deg);z-index:1}.open .seal{opacity:0}.open .card{transform:translateY(-48%)}
+#music{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:8;width:52px;height:52px;padding:0;border-radius:50%;font-size:24px}
+#music.on{animation:pulse 1.8s infinite}
+#note{position:fixed;right:16px;bottom:80px;z-index:8;background:#fff;border-radius:14px;padding:8px 14px;font-size:16px;box-shadow:0 5px 20px #35546e30}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity 1.2s,transform 1.2s}.js .rv.in{opacity:1;transform:none}
+/* ТИПОГРАФИКА */
+h1,h2,.script,.big,.card,.seal,.timer b{font-family:"Noto Serif",Georgia,serif}
+h1,h2,.script,.big{text-wrap:balance;overflow-wrap:break-word;font-synthesis:none}
+h1{font-size:clamp(36px,11vw,56px);line-height:1.3}
+h2{font-size:18px;line-height:1.7;letter-spacing:.08em}
+.script{font-style:italic;font-weight:400;line-height:1.5}
+.big{font-size:clamp(22px,6.2vw,28px);line-height:1.55}
+.timer b{font-size:26px}.timer small{font-size:13px}
+#music{font-size:22px}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.95)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #6ba6d188}100%{box-shadow:0 0 0 16px #6ba6d100}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#b9c7d5"/><stop offset=".42" stop-color="#f7fafc"/><stop offset=".62" stop-color="#7f95aa"/><stop offset=".8" stop-color="#eef4f9"/><stop offset="1" stop-color="#94a9bd"/></linearGradient>
+<radialGradient id="pearl" cx=".35" cy=".3"><stop stop-color="#fff"/><stop offset=".6" stop-color="#e3edf5"/><stop offset="1" stop-color="#9db4c9"/></radialGradient>
+</defs></svg>
+
+<div id="cover">
+  <p class="script big">Сізге шақыру келді</p>
+  <div class="env" id="env">
+    <div class="back"></div><div class="card script">R &amp; G</div><div class="front"></div><div class="flap"></div>
+    <div class="seal"><span>R &amp; G</span><svg viewBox="0 0 44 18" fill="none" stroke="#55718a" stroke-width="1.6"><circle cx="17" cy="9" r="7"/><circle cx="27" cy="9" r="7"/></svg></div>
+  </div>
+  <button id="open">Шақыруды ашу</button>
+</div>
+
+<main>
+<section>
+  <div data-rings></div>
+  <div class="frame rv">
+    <h1><span>Рихсибек</span><i>&amp;</i><span>Гулмира</span></h1>
+    <div class="line">✦</div>
+    <h2>ҮЙЛЕНУ ТОЙЫНА ШАҚЫРУ</h2>
+  </div>
+</section>
+<section class="rv" data-flower>
+  <p class="script big">Құрметті <span style="white-space:nowrap">ағайын-туыс,</span> бауырлар, <span style="white-space:nowrap">құда-жекжат,</span> <span style="white-space:nowrap">дос-жаран!</span></p>
+  <div class="line">❀</div>
+  <p>Сіздерді өміріміздегі ең ерекше әрі қуанышты күніміз — үйлену тойымыздың қадірлі қонағы болуға шақырамыз!</p>
+  <p style="margin-top:18px">Ақ тілектеріңізді арнап, қуанышымызға ортақтассаңыздар, біз үшін үлкен мәртебе болмақ!</p>
+</section>
+<section class="rv">
+  <h2>ТОЙ КҮНІ</h2>
+  <p class="big">10 ҚАҢТАР 2027 ЖЫЛ</p><p>Сағат 17:00</p>
+  <div class="timer" id="timer"><div><b>0</b><small>Күн</small></div><div><b>0</b><small>Сағат</small></div><div><b>0</b><small>Минут</small></div><div><b>0</b><small>Секунд</small></div></div>
+  <p id="done" hidden>Той күні де келді!</p>
+</section>
+<section class="rv">
+  <div class="frame">
+    <svg viewBox="0 0 240 130" width="240" style="max-width:100%" fill="#e6f2fb" stroke="#6f8ea9" stroke-width="1.5" aria-label="Мейрамхана суреті">
+      <path d="M30 120V62h180v58zM20 62L120 18l100 44zM8 120h224"/><circle cx="120" cy="44" r="9" fill="#fff"/>
+      <path d="M45 120V85a10 10 0 0120 0v35M77 120V85a10 10 0 0120 0v35M143 120V85a10 10 0 0120 0v35M175 120V85a10 10 0 0120 0v35M106 120V84a14 14 0 0128 0v36M120 70v50" fill="#fff"/>
+    </svg>
+    <h2 style="margin-top:16px">ТОЙ ӨТЕТІН ОРЫН</h2>
+    <p class="big">«Бунйод» мейрамханасы</p><p>Ункорган көшесі</p>
+  </div>
+</section>
+<section class="rv" data-flower>
+  <h2>ТОЙ ИЕЛЕРІ</h2><div class="line">❀</div>
+  <p class="script" style="font-size:clamp(28px,8vw,40px)">Хусановтар әулеті</p><div class="line">❀</div>
+</section>
+<section class="rv" data-flower style="padding-bottom:100px">
+  <div data-rings></div>
+  <p class="big">Қуанышымызға ортақтасып, ақ тілектеріңізді арнағандарыңыз үшін алғысымыз шексіз!</p>
+  <div class="line">✦</div>
+  <p>Ізгі ниетпен,</p><p class="script big">Рихсибек &amp; Гулмира</p>
+</section>
+</main>
+<button id="music" hidden aria-label="Музыканы қосу немесе тоқтату">♫</button>
+<div id="note" hidden role="status"></div>
+<audio id="audio" loop preload="none"></audio>
+
+<script>
+// БАПТАУЛАР
+const MUSIC_SRC = 'music.mp3';   // рұқсат етілген MP3 файл
+
+const $ = s => document.querySelector(s);
+document.documentElement.classList.add('js');
+document.body.classList.add('locked');
+
+// Жүзіктер, інжу, гүлдер
+const band = (x, extra='') => `<g fill="none" ${extra}><circle cx="${x}" cy="150" r="80" pathLength="360" stroke="#6e879e" stroke-width="19"/><circle cx="${x}" cy="150" r="80" pathLength="360" stroke="url(#metal)" stroke-width="16"/><circle cx="${x}" cy="150" r="84" pathLength="360" stroke="#fff" stroke-width="2"/></g>`;
+const gem = (x,y,s) => `<g transform="translate(${x} ${y}) scale(${s})" stroke="#7fa6c6" stroke-width=".7"><path d="M-10-3L-5-9H5L10-3 0 10Z" fill="#eaf7ff"/><path d="M-10-3H10M-5-9L-3-3 0 10 3-3 5-9" fill="none"/></g>`;
+const star = (x,y,d) => `<path class="spark" style="animation-delay:${d}s" transform="translate(${x} ${y})" d="M0-13Q1-1 13 0Q1 1 0 13Q-1 1-13 0Q-1-1 0-13Z" fill="#fff" stroke="#9cc3df" stroke-width=".6"/>`;
+let stones = '';
+for (let a=200; a<=340; a+=14){const r=a*Math.PI/180; stones+=gem(150+80*Math.cos(r),150+80*Math.sin(r),.55)}
+const pearls = [[45,245,9],[63,258,6],[80,265,4],[345,55,8],[329,42,5],[356,73,4]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${p[2]}" fill="url(#pearl)"/>`).join('');
+const rings = `<svg class="rings" viewBox="0 0 385 300" role="img" aria-label="Қос неке жүзігі">
+<ellipse cx="192" cy="265" rx="135" ry="13" fill="#5c87aa" opacity=".14"/>
+<path d="M20 215Q70 290 160 280M365 90Q340 15 250 25" fill="none" stroke="#9fb2c4"/>
+<g transform="rotate(-10 192 150)">${band(150)}${stones}${band(235)}
+<g stroke-dasharray="36 324">${band(150,'transform="rotate(-76 150 150)"')}</g>${gem(235,57,2.3)}
+${star(250,45,0)}${star(150,70,1.1)}${star(98,103,2)}${star(300,110,1.6)}</g>${pearls}</svg>`;
+document.querySelectorAll('[data-rings]').forEach(e=>e.innerHTML=rings);
+const petals=[0,72,144,216,288].map(a=>`<ellipse cy="-16" rx="11" ry="16" transform="rotate(${a})"/>`).join('');
+document.querySelectorAll('[data-flower]').forEach((e,i)=>e.insertAdjacentHTML('afterbegin',`<svg class="flower" style="top:4px;${i%2?'left':'right'}:6px" viewBox="-34 -34 68 68" fill="#cfe5f6" stroke="#8fabc3">${petals}<circle r="7" fill="url(#pearl)"/></svg>`));
+
+// Музыка
+const audio=$('#audio'), mb=$('#music');
+audio.src=MUSIC_SRC;
+function note(t){const n=$('#note');n.textContent=t;n.hidden=false;setTimeout(()=>n.hidden=true,3500)}
+function play(){audio.play().catch(()=>note('Музыка қосылмады: аудиофайл әлі жоқ немесе браузер тоқтатты'))}
+audio.onplay=()=>mb.classList.add('on');
+audio.onpause=()=>mb.classList.remove('on');
+mb.onclick=()=>audio.paused?play():audio.pause();
+
+// Конверт
+$('#open').onclick=function(){
+  this.disabled=true; play(); $('#env').classList.add('open');
+  setTimeout(()=>{
+    $('#cover').classList.add('gone'); document.body.classList.remove('locked'); mb.hidden=false; scrollTo(0,0);
+    if(!('IntersectionObserver' in window)) return document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));
+    const io=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+    document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+  },1900);
+};
+
+// Таймер (Қазақстан уақыты, UTC+5)
+const end=Date.parse('2027-01-10T17:00:00+05:00');
+function tick(){
+  let s=Math.max(0,Math.floor((end-Date.now())/1000));
+  const v=[s/86400,s%86400/3600,s%3600/60,s%60].map(Math.floor);
+  document.querySelectorAll('#timer b').forEach((b,i)=>b.textContent=v[i]);
+  $('#done').hidden=s>0;
+}
+tick(); setInterval(tick,1000);
+
+</script>
+</body>
+</html>
